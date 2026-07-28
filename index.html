@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study Planner</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Hero -->
+    <section id="hero">
+        <div class="hero-content">
+            <div class="hero-icon">
+                <i class="fa-solid fa-book-open"></i>
+            </div>
+            <h1>Study Planner</h1>
+            <p class="tagline">
+                Stay organized, one task at a time.
+            </p>
+            <p class="description">
+                Turn your assignments into achievements by organizing
+                tasks, tracking deadlines, and staying productive every day.
+            </p>
+            <a href="dashboard.html" class="btn">
+                Get Started
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- My Tasks -->
+    <section id="tasks-preview">
+
+        <h2>My Tasks</h2>
+
+        <p class="preview-subtitle">
+            Here's a quick overview of your study tasks.
+        </p>
+
+        <div id="previewTaskContainer" class="preview-grid">
+
+        </div>
+
+    </section>
+
+    <!-- Progress -->
+    <section id="landing-progress">
+
+        <h2>Study Progress</h2>
+
+        <div class="progress-bar">
+
+            <div class="progress-fill" id="landingProgressFill"></div>
+
+        </div>
+
+        <p id="landingProgressText">
+            0 of 0 completed
+        </p>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>
+            Made with 🤎 by Hanum
+        </p>
+    </footer>
+    <script src="landing.js"></script>
+</body>
+</html>

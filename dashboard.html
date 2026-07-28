@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study Planner Dashboard</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main class="dashboard">
+        <!-- Header -->
+        <header class="dashboard-header">
+            <h1>
+                <i class="fa-solid fa-book-open"></i>
+                Study Planner
+            </h1>
+            <h2>Good Afernoon, Hanum 🌿</h2>
+            <p>
+                Stay focused and keep learning today.
+            </p>
+        </header>
+
+        <!-- Add Task -->
+        <section class="task-form">
+            <h3>Add New Task</h3>
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="Enter your task">
+            <input
+                type="date"
+                id="deadlineInput">
+            <button id="addTaskBtn">
+                <i class="fa-solid fa-plus"></i>
+                Add Task
+            </button>
+        </section>
+
+        <!-- Task List -->
+        <section class="task-list">
+            <h3>Today's Tasks</h3>
+            <ul id="taskList">
+            </ul>
+        </section>
+
+        <!-- Progress -->
+        <section class="progress-card">
+            <h3>Today's Progress</h3>
+            <div class="progress-bar">
+                <div class="progress-fill">
+                </div>
+            </div>
+            <p id="progressText">
+                0 of 0 completed
+            </p>
+        </section>
+
+        <!-- Quote -->
+        <section class="quote-card">
+            <h3>
+                ✨ Quote of the Day
+            </h3>
+            <p id="quote">
+                Small progress is still progress.
+            </p>
+            <a href="index.html" class="back-btn">
+                ← Back to Home
+            </a>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body> 
+</html>
